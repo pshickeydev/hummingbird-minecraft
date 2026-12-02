@@ -7,7 +7,7 @@ WORKDIR /tmp
 RUN ["/usr/bin/curl", "-O", "https://piston-data.mojang.com/v1/objects/33680f5f2ac32864d6d7cf5e56a705fdb3e05f4c/server.jar"]
 
 # Run Minecraft server
-FROM registry.access.redhat.com/hi/openjdk:25.0.5-runtime@sha256:e6b681b1b8d81b4a3d03828636bb8654dc9ff57d41b1a8a5a7427f562a86b3bd
+FROM registry.access.redhat.com/hi/openjdk:25.0.5-runtime@sha256:d6bfc3707c803bf19e42d622a17a371b146a1e5747343efa39781adece0c6418
 USER 65532
 # Application binary
 COPY --from=downloader --chown=65532:65532 /tmp/server.jar /app/server.jar
