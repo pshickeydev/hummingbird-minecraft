@@ -2,7 +2,7 @@ ARG BUILD_DATE=$(date -u +'%Y-%m-%dT%H:%M:%SZ')
 ARG MINECRAFT_VERSION="26.4"
 
 # Download latest Minecraft server jar
-FROM registry.access.redhat.com/hi/curl:8.24.0@sha256:fa2117c28ea287ba590538d6789e721ab33917a5afe30aef3f4a93c1310163be AS downloader
+FROM registry.access.redhat.com/hi/curl:8.24.0@sha256:65faa34d4a5d9138a34e32c1ae97716ef96ac3bbec180f2a7d64d3a8efa87214 AS downloader
 WORKDIR /tmp
 RUN ["/usr/bin/curl", "-O", "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar"]
 
